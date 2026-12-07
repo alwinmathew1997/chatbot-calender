@@ -106,7 +106,7 @@ async function loadStatus() {
     const ok = s.google_connected && s.openai_configured;
     $("status").innerHTML =
       `<span class="dot" style="background:${ok ? "#12b76a" : "#f04438"}"></span>` +
-      (s.google_connected ? `Google: ${s.email || "connected"}` : "Google: not connected (run <code>uv run python -m app.auth</code>)") +
+      (s.google_connected ? `Google: ${s.email || "connected"}` : "Google: not connected (run <code>npm run auth</code>)") +
       ` · OpenAI: ${s.openai_configured ? s.model : "missing key"} · ${s.timezone}` +
       (s.next_brief ? ` · Next brief: ${new Date(s.next_brief).toLocaleString()}` : "");
   } catch (e) { $("status").textContent = "Server unreachable"; }

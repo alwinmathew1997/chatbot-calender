@@ -2,6 +2,4 @@
 credentials.json
 token.json
 data/
-.venv/
-__pycache__/
-*.pyc
+node_modules/
